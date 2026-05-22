@@ -46,9 +46,17 @@ export default function Hero() {
             transition={{ duration: 0.9 }}
             className="flex justify-center lg:justify-end"
           >
-            <button className="w-full max-w-xs rounded-[20px] bg-yellow-500 px-10 py-4 text-lg font-bold text-white shadow-[0_0_30px_rgba(234,179,8,0.35)] hover:scale-105 transition">
-              PLAY NOW
-            </button>
+           <a 
+              href="https://indno1.com" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="w-full max-w-xs block"
+              title="Ludo Players PLAY NOW"
+            >
+              <button className="w-full rounded-[20px] bg-yellow-500 px-10 py-4 text-lg font-bold text-white shadow-[0_0_30px_rgba(234,179,8,0.35)] hover:scale-105 transition-transform duration-200 dynamic-pulse">
+                PLAY NOW
+              </button>
+            </a>
           </motion.div>
         </div>
       </div>

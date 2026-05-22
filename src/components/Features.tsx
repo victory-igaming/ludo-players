@@ -11,21 +11,25 @@ const features = [
     icon: Trophy,
     title: "1 Million+ Downloads",
     desc: "Join a massive global community of Ludo enthusiasts enjoying exciting multiplayer matches every single day.",
+    urls:"https://indno1.com/?popup=promotions"
   },
   {
     icon: Users,
     title: "Play With Friends",
     desc: "Create private rooms, share room codes, and challenge your friends or family anytime without limits.",
+    urls:"https://indno1.com/?popup=promotions"
   },
   {
     icon: ShieldCheck,
     title: "Safe & Fair Gameplay",
     desc: "Enjoy smooth, secure, and fair multiplayer matches designed for uninterrupted entertainment and competitive fun.",
+    urls:"https://indno1.com/?popup=promotions"
   },
   {
     icon: Smartphone,
     title: "Play On Any Device",
     desc: "Access Ludo Players seamlessly on smartphones, tablets, and laptops wherever you go.",
+    urls:"https://indno1.com/?popup=promotions"
   },
 ];
 
@@ -44,7 +48,7 @@ export default function Features() {
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         
         {/* Section Heading */}
-        <div className="text-center mb-20">
+        <div id="features" className="text-center mb-20">
           <span className="text-yellow-400 uppercase tracking-[4px] text-sm">
             Why Players Love Ludo Players
           </span>
@@ -66,6 +70,7 @@ export default function Features() {
               key={index}
               className="group p-8 rounded-3xl bg-gradient-to-b from-zinc-900 to-black border border-white/5 hover:border-yellow-500/30 transition-all duration-300 hover:-translate-y-2"
             >
+              <a href={feature.urls}  title={feature.title} target="_blank"  rel="noopener noreferrer" className="w-full max-w-xs block" >
               {/* Icon */}
               <div className="w-16 h-16 rounded-2xl border border-cyan-400/30 bg-cyan-400/5 flex items-center justify-center blue-icon-glow mb-6 group-hover:scale-110 transition">
                 <feature.icon className="text-cyan-400" size={30} />
@@ -80,6 +85,7 @@ export default function Features() {
               <p className="text-gray-400 leading-7 text-sm">
                 {feature.desc}
               </p>
+              </a>
             </div>
           ))}
         </div>
@@ -88,7 +94,7 @@ export default function Features() {
         <div className="mt-24 grid lg:grid-cols-2 gap-16 items-center">
           
           {/* Left Content */}
-          <div>
+          <div id="leaderboard">
             <span className="text-yellow-400 uppercase tracking-[3px] text-sm">
               About Ludo Players
             </span>

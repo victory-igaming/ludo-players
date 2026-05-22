@@ -13,8 +13,18 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Ludo Players",
-  description: "Premium Gaming Experience",
+  title: "Ludo Players - Play Ludo Online",
+  description: "Premium Gaming Play Ludo &amp; Earn Instant Paytm Cash",
+    keywords: [ 
+      "ludo",
+      "ludo players",
+      "gametion",
+      "online ludo",
+      "play ludo",
+      "ludo live",
+      "lido",
+      "board games",
+    ]
 };
 
 export default function RootLayout({
